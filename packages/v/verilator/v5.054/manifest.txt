@@ -1,42 +1,82 @@
 {
-    ["windows-x64-vc14.44.35207-10253c39aca14760ae4382272800b680"] = {
-        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.44.35207-10253c39aca14760ae4382272800b680.7z",
+    ["windows-x64-vc14.44.35207-86a7f5b297534f14b931c2d73f8b4651"] = {
         toolset = "14.44.35207",
-        sha256 = "debe40480eb5d80350ab4c3fce07055f850f8ff27788ea97f8300a1c534c778b"
+        sha256 = "8404a85a971373d62bd77b8925ddfdb1fa0a14e907d3b09ec814b7c0563fcc46",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.44.35207-86a7f5b297534f14b931c2d73f8b4651.7z"
     },
-    ["windows-x64-vc14.44.35207-8728b310c2df4f069041ecf02d395c58"] = {
-        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.44.35207-8728b310c2df4f069041ecf02d395c58.7z",
+    ["windows-x86-vc14.44.35207-86a7f5b297534f14b931c2d73f8b4651"] = {
         toolset = "14.44.35207",
-        sha256 = "79e6a55cbff7afefa25c9244aaa7c928e171115de0d877d91e1498610343e071"
+        sha256 = "0a101643a5f6fb3795aa61e2f7729a8fe0a4d37d1357ede4508c3f233e99608a",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.44.35207-86a7f5b297534f14b931c2d73f8b4651.7z"
     },
-    ["windows-x86-vc14.44.35207-8728b310c2df4f069041ecf02d395c58"] = {
-        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.44.35207-8728b310c2df4f069041ecf02d395c58.7z",
-        toolset = "14.44.35207",
-        sha256 = "6bc708aa702e788c2634dda0568a7f5919229b51dfaeb1c1d7d0ad67ae900f45"
-    },
-    ["windows-x64-vc14.51.36231-8728b310c2df4f069041ecf02d395c58"] = {
-        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.51.36231-8728b310c2df4f069041ecf02d395c58.7z",
-        toolset = "14.51.36231",
-        sha256 = "b76a22ff2f53b38cc96fbef8384bc0ea97b0c61a2241d52c88414375bb55a5df"
-    },
-    ["windows-x86-vc14.51.36231-10253c39aca14760ae4382272800b680"] = {
-        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.51.36231-10253c39aca14760ae4382272800b680.7z",
-        toolset = "14.51.36231",
-        sha256 = "01b3a6f337dc0e416106988d8bd4c98de93917df53a5e6a27bdd3b7fa336c8ca"
-    },
-    ["windows-x64-vc14.51.36231-10253c39aca14760ae4382272800b680"] = {
-        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.51.36231-10253c39aca14760ae4382272800b680.7z",
-        toolset = "14.51.36231",
-        sha256 = "94b1a0c8947fa9787a6b2649a99fe254dad56149756f77ef8dd752fe8c13d259"
+    ["windows-x86-vc14.52.37025-86a7f5b297534f14b931c2d73f8b4651"] = {
+        toolset = "14.52.37025",
+        sha256 = "055b8d611760c660289eb62586cdca49e37064bafdf38d332dcf574f967cbd2c",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.52.37025-86a7f5b297534f14b931c2d73f8b4651.7z"
     },
     ["windows-x86-vc14.44.35207-10253c39aca14760ae4382272800b680"] = {
-        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.44.35207-10253c39aca14760ae4382272800b680.7z",
         toolset = "14.44.35207",
-        sha256 = "614623988f2fd34123139463fef3fa2b4609b423c77599719dab2637a420e0f3"
+        sha256 = "614623988f2fd34123139463fef3fa2b4609b423c77599719dab2637a420e0f3",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.44.35207-10253c39aca14760ae4382272800b680.7z"
+    },
+    ["windows-x64-vc14.44.35207-8728b310c2df4f069041ecf02d395c58"] = {
+        toolset = "14.44.35207",
+        sha256 = "79e6a55cbff7afefa25c9244aaa7c928e171115de0d877d91e1498610343e071",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.44.35207-8728b310c2df4f069041ecf02d395c58.7z"
+    },
+    ["windows-x86-vc14.51.36231-10253c39aca14760ae4382272800b680"] = {
+        toolset = "14.51.36231",
+        sha256 = "01b3a6f337dc0e416106988d8bd4c98de93917df53a5e6a27bdd3b7fa336c8ca",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.51.36231-10253c39aca14760ae4382272800b680.7z"
+    },
+    ["windows-x64-vc14.51.36231-10253c39aca14760ae4382272800b680"] = {
+        toolset = "14.51.36231",
+        sha256 = "94b1a0c8947fa9787a6b2649a99fe254dad56149756f77ef8dd752fe8c13d259",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.51.36231-10253c39aca14760ae4382272800b680.7z"
+    },
+    ["windows-x64-vc14.52.37025-ca048e21450f4d9a8ede036718a1ff9a"] = {
+        toolset = "14.52.37025",
+        sha256 = "7c4e1b53c6464a6f877ecd541e6ed2bbccb358de12cab3ceb73595e8ca0b2972",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.52.37025-ca048e21450f4d9a8ede036718a1ff9a.7z"
     },
     ["windows-x86-vc14.51.36231-8728b310c2df4f069041ecf02d395c58"] = {
-        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.51.36231-8728b310c2df4f069041ecf02d395c58.7z",
         toolset = "14.51.36231",
-        sha256 = "b2de59e9a915831d7522991624a2a15e1b28da9c4533cc69c3d2240d59711a80"
+        sha256 = "b2de59e9a915831d7522991624a2a15e1b28da9c4533cc69c3d2240d59711a80",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.51.36231-8728b310c2df4f069041ecf02d395c58.7z"
+    },
+    ["windows-x86-vc14.52.37025-ca048e21450f4d9a8ede036718a1ff9a"] = {
+        toolset = "14.52.37025",
+        sha256 = "7f6366dc69303308a8913a84e3ff0cc0f280b24be666bf8e6fe858c3640c31bc",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.52.37025-ca048e21450f4d9a8ede036718a1ff9a.7z"
+    },
+    ["windows-x86-vc14.44.35207-8728b310c2df4f069041ecf02d395c58"] = {
+        toolset = "14.44.35207",
+        sha256 = "6bc708aa702e788c2634dda0568a7f5919229b51dfaeb1c1d7d0ad67ae900f45",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.44.35207-8728b310c2df4f069041ecf02d395c58.7z"
+    },
+    ["windows-x64-vc14.44.35207-10253c39aca14760ae4382272800b680"] = {
+        toolset = "14.44.35207",
+        sha256 = "debe40480eb5d80350ab4c3fce07055f850f8ff27788ea97f8300a1c534c778b",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.44.35207-10253c39aca14760ae4382272800b680.7z"
+    },
+    ["windows-x64-vc14.44.35207-ca048e21450f4d9a8ede036718a1ff9a"] = {
+        toolset = "14.44.35207",
+        sha256 = "4c703266733eba5e9e614ca652313225e3157a01644dc4e225e13e6d9a0339e1",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.44.35207-ca048e21450f4d9a8ede036718a1ff9a.7z"
+    },
+    ["windows-x86-vc14.44.35207-ca048e21450f4d9a8ede036718a1ff9a"] = {
+        toolset = "14.44.35207",
+        sha256 = "28456b439ecb049c9b88871f7055135b864f40ac971d5a3840288fdb3d5a873f",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x86-vc14.44.35207-ca048e21450f4d9a8ede036718a1ff9a.7z"
+    },
+    ["windows-x64-vc14.51.36231-8728b310c2df4f069041ecf02d395c58"] = {
+        toolset = "14.51.36231",
+        sha256 = "b76a22ff2f53b38cc96fbef8384bc0ea97b0c61a2241d52c88414375bb55a5df",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.51.36231-8728b310c2df4f069041ecf02d395c58.7z"
+    },
+    ["windows-x64-vc14.52.37025-86a7f5b297534f14b931c2d73f8b4651"] = {
+        toolset = "14.52.37025",
+        sha256 = "810ee2f0b70257d0df2c3dc1dc14b169587bcab1e4936b0206f68ee30c318adb",
+        urls = "https://github.com/xmake-mirror/build-artifacts/releases/download/verilator-v5.054/windows-x64-vc14.52.37025-86a7f5b297534f14b931c2d73f8b4651.7z"
     }
 }
